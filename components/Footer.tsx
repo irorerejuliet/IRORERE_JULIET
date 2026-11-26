@@ -9,8 +9,8 @@ const socialLinks = [
     href: "https://linkedin.com/in/irorere-juliet-092b92320",
     label: "LinkedIn",
   },
-  { icon: "Twitter", href: "https://twitter.com", label: "Twitter" },
-  { icon: "Email", href: "https://x.com/irorerejuliet1?s=21", label: "Email" },
+  { icon: "Twitter", href: "https://x.com/irorerejuliet1", label: "Twitter" },
+  { icon: "Email", href: "mailto:irorerejuliet@gmail.com", label: "Email" },
 ];
 
 export function Footer() {
@@ -26,7 +26,7 @@ export function Footer() {
             viewport={{ once: true }}
           >
             <p className="text-2xl font-bold text-accent">IRORERE JULIET</p>
-            <p className="text-foreground/60 text-sm mt-1">Frontend Developer</p>
+            <p className="text-foreground/60 text-sm mt-1">QA Engineer</p>
           </motion.div>
 
           {/* Social Links */}

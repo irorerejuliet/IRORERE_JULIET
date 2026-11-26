@@ -62,12 +62,12 @@ export function Contact() {
             </span>
 
             <h2 className="text-4xl sm:text-5xl font-bold text-foreground mt-2 mb-6">
-              Let&apos;s work <span className="text-accent">together</span>
+              Hiring a <span className="text-accent">QA Engineer?</span>
             </h2>
 
             <p className="text-lg text-foreground/70 max-w-2xl mx-auto">
-              Have a project in mind? I&apos;m always excited to collaborate on
-              interesting work.
+              I&apos;m open to QA roles in fintech and banking, remote or with
+              relocation. Send me a message below.
             </p>
           </motion.div>
 
@@ -118,7 +118,7 @@ export function Contact() {
                 onChange={handleChange}
                 required
                 className="w-full px-4 py-3 rounded-lg bg-background border border-border focus:border-accent outline-none resize-none"
-                placeholder="Tell me about your project..."
+                placeholder="Tell me about the role..."
               />
             </div>
 

@@ -8,27 +8,27 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Juliet | Frontend Engineer",
+  title: "Juliet Irorere | QA Engineer",
   description:
-    "Frontend engineer building scalable, high-performance web applications with React, Next.js, and TypeScript.",
+    "QA Engineer testing web apps and APIs end to end, with a frontend development background and a Banking & Finance degree.",
   keywords: [
+    "QA Engineer",
+    "Software Tester",
+    "Manual Testing",
+    "API Testing",
+    "Postman",
+    "Jira",
+    "Fintech QA",
     "Frontend Developer",
-    "Frontend Engineer",
-    "React Developer",
-    "Next.js Developer",
-    "TypeScript",
-    "UI Developer",
-    "Web Developer Portfolio",
-    "Juliet Developer",
   ],
-  authors: [{ name: "Juliet" }],
+  authors: [{ name: "Juliet Irorere" }],
   creator: "Juliet",
-  metadataBase: new URL("https://your-domain.com"),
+  metadataBase: new URL("https://irorere-juliet-portfolio.vercel.app"),
   openGraph: {
-    title: "Juliet | Frontend Developer",
+    title: "Juliet Irorere | QA Engineer",
     description:
-      "Frontend Developer building scalable, high-performance web applications with React, Next.js, and TypeScript.",
-    url: "https://your-domain.com",
+    "QA Engineer testing web apps and APIs end to end, with a frontend development background and a Banking & Finance degree.",
+    url: "https://irorere-juliet-portfolio.vercel.app",
     siteName: "Juliet Portfolio",
     type: "website",
     images: [
@@ -42,9 +42,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Juliet | Frontend Engineer",
+    title: "Juliet Irorere | QA Engineer",
     description:
-      "Frontend Developer building scalable, high-performance web applications with React, Next.js, and TypeScript.",
+    "QA Engineer testing web apps and APIs end to end, with a frontend development background and a Banking & Finance degree.",
     images: ["/images/potriat.jpg"],
   },
   robots:{

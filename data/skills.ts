@@ -5,50 +5,27 @@ export interface SkillCategory {
 
 export const skillCategories: SkillCategory[] = [
   {
-    name: "Core Frontend",
-    skills: ["React", "Next.js", "TypeScript", "JavaScript", "HTML5", "CSS"],
-  },
-  {
-    name: "Styling & Animation",
+    name: "Testing",
     skills: [
-      "Tailwind CSS",
-      "Framer Motion",
-      "CSS Animations",
-      "Styled Components",
-      "CSS Grid",
-      "Flexbox",
+      "Functional Testing",
+      "Regression Testing",
+      "Exploratory Testing",
+      "API Testing",
+      "Responsive Testing",
+      "Test Case Design",
+      "Bug Reporting",
     ],
   },
   {
-    name: "Backend & APIs",
-    skills: [
-      "Supabase",
-      "REST API Integration",
-      "Authentication",
-      "Database Design",
-    ],
+    name: "QA Tools",
+    skills: ["Apidog", "Postman", "Jira", "Linear", "Chrome DevTools", "Git", "GitHub"],
   },
   {
-    name: "Tools & Development",
-    skills: [
-      "Git",
-      "GitHub",
-      "VS Code",
-      "Postman",
-      "Vercel",
-      "npm",
-      "pnpm",
-      "Vite",
-      "Webpack",
-    ],
+    name: "Automation (in progress)",
+    skills: ["Playwright", "TypeScript"],
   },
   {
-    name: "UI/UX & Design",
-    skills: [
-      "Responsive Design",
-      "Accessibility (a11y)",
-      "Component Design",
-      "Web Performance",
-    ],
+    name: "Frontend (why I debug faster)",
+    skills: ["React", "Next.js", "TypeScript", "JavaScript", "Tailwind CSS", "Supabase"],
   },
 ];

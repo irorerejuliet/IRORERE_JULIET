@@ -45,11 +45,8 @@ export function Hero() {
             variants={fadeInUp}
             className="text-4xl sm:text-5xl lg:text-6xl font-bold text-foreground mb-8 leading-tight"
           >
-            I build modern{" "}
-            <span className="text-accent">
-              high-performance web applications
-            </span>{" "}
-            with React & Next.js
+            QA Engineer who finds the bugs that{" "}
+            <span className="text-accent">cost users money and trust</span>
           </motion.h1>
 
           {/* Subtitle */}
@@ -57,8 +54,9 @@ export function Hero() {
             variants={fadeInUp}
             className="text-lg text-muted-foreground mb-12 max-w-xl leading-relaxed"
           >
-            Frontend developer specializing in React, TypeScript & modern UI.
-            Turning complex problems into elegant, performant interfaces.
+            I test web apps and APIs end to end, from sign-in to payments. I
+            spent years building frontends, so I read the code behind the bug
+            and tell developers exactly where it is.
           </motion.p>
 
           {/* Buttons */}
@@ -70,7 +68,7 @@ export function Hero() {
               href="#projects"
               className="group px-6 sm:px-8 py-4 bg-accent text-accent-foreground font-semibold rounded-lg hover:bg-accent/90 transition-all duration-300 flex items-center justify-center gap-2 shadow-lg hover:shadow-xl flex-1 sm:flex-none"
             >
-              View Work
+              View QA Work
               <span className="group-hover:translate-x-1 transition-transform duration-200">
                 →
               </span>

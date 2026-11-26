@@ -17,17 +17,20 @@ export function About() {
           <motion.div variants={fadeInUp} className="mb-16">
             <span className="text-accent text-sm font-mono font-semibold tracking-widest uppercase">ABOUT ME</span>
             <h2 className="text-4xl sm:text-5xl font-bold text-foreground mt-2">
-              Passionate about <span className="text-accent">digital</span> craftsmanship
+              A tester who <span className="text-accent">reads the code</span>
             </h2>
           </motion.div>
 
           {/* Main bio */}
           <motion.div variants={fadeInUp} className="max-w-3xl ">
             <p className="text-lg sm:text-xl text-foreground/80 leading-relaxed mb-6">
-              I'm a frontend developer who specializes in creating beautiful, accessible, and performant web experiences. With a deep understanding of React, TypeScript, and modern CSS, I transform complex problems into elegant solutions that users love.
+              I&apos;m a QA Engineer with a Banking &amp; Finance degree and over 3 years as a frontend developer. When I find a bug, I don&apos;t stop at &quot;it&apos;s broken.&quot; I open DevTools, check the network request and the API response, and give developers a clear report they can act on.
+            </p>
+            <p className="text-lg sm:text-xl text-foreground/80 leading-relaxed mb-6">
+              I do manual, exploratory and regression testing on web apps, test APIs with Postman, and write bug reports in Jira with steps, expected vs actual results and evidence. I grew from frontend intern to QA Engineer at the same company.
             </p>
             <p className="text-lg sm:text-xl text-foreground/80 leading-relaxed">
-              My philosophy is simple: code should be clean, interfaces should be intuitive, and experiences should be delightful. Whether it's building responsive layouts, optimizing performance, or crafting smooth animations, I bring both technical skill and creative thinking to every project.
+              I&apos;m adding Playwright with TypeScript to my toolkit, starting with automating the flows I already test by hand. I&apos;m looking for QA roles in fintech and banking.
             </p>
           </motion.div>
         </motion.div>

@@ -27,7 +27,7 @@ export function Projects() {
           {/* Section header */}
           <motion.div variants={fadeInUp}>
             <span className="text-accent text-sm font-mono font-semibold tracking-widest uppercase">SELECTED WORK</span>
-            <h2 className="text-4xl sm:text-5xl font-bold text-foreground mt-2">Recent <span className="text-accent">Projects</span></h2>
+            <h2 className="text-4xl sm:text-5xl font-bold text-foreground mt-2">QA Work &amp; <span className="text-accent">Projects</span></h2>
           </motion.div>
 
           {/* Filter buttons */}

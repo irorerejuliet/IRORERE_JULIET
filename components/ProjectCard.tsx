@@ -36,6 +36,15 @@ export function ProjectCard({ project }: ProjectCardProps) {
           <p className="text-sm text-foreground/70">{project.description}</p>
         </div>
 
+        {/* QA highlights */}
+        {project.highlights && (
+          <ul className="space-y-1 text-sm text-foreground/80 list-disc pl-4 marker:text-accent">
+            {project.highlights.map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+          </ul>
+        )}
+
         {/* Tags */}
         <div className="flex flex-wrap gap-2">
           {project.tags.map((tag, index) => (

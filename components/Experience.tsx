@@ -1,5 +1,64 @@
 "use client";
 
+interface Role {
+  title: string;
+  company: string;
+  dates: string;
+  location: string;
+  points: string[];
+}
+
+// Keep these dates in sync with LinkedIn and the CV.
+const roles: Role[] = [
+  {
+    title: "QA Engineer",
+    company: "MyVamsnet Limited",
+    dates: "Jan 2025 – Present",
+    location: "Remote",
+    points: [
+      "Test AngyCare Provider, a care-services platform connecting families with caregivers, doctors and home-service providers.",
+      "Wrote 40 test cases covering sign-up, login, profile completion and provider flows.",
+      "Logged 5 defects in Jira with reproduction steps, expected vs actual results and screenshots.",
+      "Found that email login failed while Google login worked, then fixed it myself using my frontend background.",
+      "Check responsiveness across screen sizes with Chrome DevTools and test APIs with Postman.",
+    ],
+  },
+  {
+    title: "Frontend Developer (Contract)",
+    company: "Akrapex Sustainable Living",
+    dates: "Apr 2025 – Dec 2025",
+    location: "Remote",
+    points: [
+      "Built authentication screens and dashboard UI in a Next.js monorepo.",
+    ],
+  },
+  {
+    title: "Frontend Developer",
+    company: "MyVamsnet Limited",
+    dates: "Oct 2023 – Jan 2025",
+    location: "Remote",
+    points: [
+      "Built and shipped new features for MyVamsnet client web apps, with unit tests written for each custom feature.",
+      "Integrated Supabase for authentication and database services.",
+      "Investigated and fixed bugs reported by users and the customer support team.",
+      "Worked with backend developers and product designers to improve usability in Agile/Scrum sprints.",
+      "Paired with other developers on features and code reviews.",
+    ],
+  },
+  {
+    title: "Frontend Developer Intern",
+    company: "MyVamsnet Limited",
+    dates: "Jan 2023 – Aug 2023",
+    location: "Remote",
+    points: [
+      "Built responsive UI components.",
+      "Tested APIs with Postman.",
+      "Used TanStack Query for data fetching and caching.",
+      "Deployed apps to Vercel.",
+    ],
+  },
+];
+
 export default function Experience() {
   return (
     <section id="experience" className="py-24 px-6 max-w-5xl mx-auto">
@@ -9,68 +68,36 @@ export default function Experience() {
         </h2>
       </div>
 
-      {/* Timeline Wrapper */}
       <div className="relative border-l border-white/10 ml-3 md:ml-6 space-y-16">
-        {/* Job 1 */}
-        <div className="relative pl-8 sm:pl-12">
-          {/* Timeline Dot */}
-          <span className="absolute -left-1.25 top-2 flex h-2.5 w-2.5 rounded-full bg-cyan-400 ring-4 ring-black" />
+        {roles.map((role, index) => (
+          <div key={`${role.title}-${role.dates}`} className="relative pl-8 sm:pl-12">
+            <span
+              className={`absolute -left-[5px] top-2 flex h-2.5 w-2.5 rounded-full ring-4 ring-black ${
+                index === 0 ? "bg-cyan-400" : "bg-white/30"
+              }`}
+            />
 
-          <div className="flex flex-col md:flex-row md:justify-between md:items-baseline gap-2 mb-6">
-            <div>
-              <h3 className="text-xl font-semibold text-white tracking-wide">
-                Front-End Developer (Remote)
-              </h3>
-              <p className="text-sm font-medium text-cyan-400/90 mt-1">
-                Myvamsnet Limited
+            <div className="flex flex-col md:flex-row md:justify-between md:items-baseline gap-2 mb-6">
+              <div>
+                <h3 className="text-xl font-semibold text-white tracking-wide">
+                  {role.title}
+                </h3>
+                <p className="text-sm font-medium text-cyan-400/90 mt-1">
+                  {role.company}
+                </p>
+              </div>
+              <p className="text-xs font-mono uppercase tracking-wider text-white/40 md:text-right">
+                {role.dates} &middot; {role.location}
               </p>
             </div>
-            <p className="text-xs font-mono uppercase tracking-wider text-white/40 md:text-right">
-              10/2025 – Present &middot; Nigeria
-            </p>
+
+            <ul className="space-y-3 text-sm md:text-base text-white/70 leading-relaxed list-disc list-outside pl-4 marker:text-cyan-400/60">
+              {role.points.map((point) => (
+                <li key={point}>{point}</li>
+              ))}
+            </ul>
           </div>
-
-          <ul className="space-y-3 text-sm md:text-base text-white/70 leading-relaxed list-disc list-outside pl-4 marker:text-cyan-400/60">
-            <li>
-              Worked in Agile/Scrum environment using Git, Jira, Slack, and
-              Teams.
-            </li>
-            <li>
-              Integrated Supabase for authentication and database services.
-            </li>
-            <li>Built and shipped features for client applications.</li>
-            <li>Fixed bugs and improved application performance.</li>
-            <li>Collaborated with backend developers and designers.</li>
-          </ul>
-        </div>
-
-        {/* Job 2 */}
-        <div className="relative pl-8 sm:pl-12">
-          {/* Timeline Dot */}
-          <span className="absolute -left-[5px] top-2 flex h-2.5 w-2.5 rounded-full bg-white/30 ring-4 ring-black" />
-
-          <div className="flex flex-col md:flex-row md:justify-between md:items-baseline gap-2 mb-6">
-            <div>
-              <h3 className="text-xl font-semibold text-white tracking-wide">
-                Front-End Developer Intern
-              </h3>
-              <p className="text-sm font-medium text-cyan-400/90 mt-1">
-                Myvamsnet Limited
-              </p>
-            </div>
-            <p className="text-xs font-mono uppercase tracking-wider text-white/40 md:text-right">
-              10/2024 – 10/2025 &middot; Remote, Nigeria
-            </p>
-          </div>
-
-          <ul className="space-y-3 text-sm md:text-base text-white/70 leading-relaxed list-disc list-outside pl-4 marker:text-white/30">
-            <li>Tested APIs using Postman.</li>
-            <li>Used TanStack Query for data fetching and caching.</li>
-            <li>Deployed apps to Vercel.</li>
-            <li>Built responsive UI components.</li>
-            <li>Worked in a collaborative team environment.</li>
-          </ul>
-        </div>
+        ))}
       </div>
     </section>
   );
